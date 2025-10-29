@@ -6,8 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4632D2E62EA2C363008D2B3A /* Article.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4632D2E02EA2C238008D2B3A /* Article.swift */; };
+		4632D2E72EA2C36C008D2B3A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4632D2E52EA2C2A8008D2B3A /* ContentView.swift */; };
+		4632D2E82EA2C370008D2B3A /* CustomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4632D2E42EA2C297008D2B3A /* CustomTabBar.swift */; };
+		4632D2E92EA2C375008D2B3A /* ArticleCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4632D2E32EA2C280008D2B3A /* ArticleCardView.swift */; };
+		4632D2EA2EA2C37A008D2B3A /* TabBarButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4632D2E22EA2C26F008D2B3A /* TabBarButton.swift */; };
+		4632D2EB2EA2C37E008D2B3A /* InfoLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4632D2E12EA2C259008D2B3A /* InfoLabel.swift */; };
+		46F34BD62EABF4B500BD3BBF /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F34BD52EABF4B500BD3BBF /* InsightsView.swift */; };
+		46F34BD82EABF71300BD3BBF /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F34BD72EABF71300BD3BBF /* MainView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		4632D2CE2EA2C1C3008D2B3A /* nexus_hub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = nexus_hub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4632D2E02EA2C238008D2B3A /* Article.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Article.swift; sourceTree = "<group>"; };
+		4632D2E12EA2C259008D2B3A /* InfoLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoLabel.swift; sourceTree = "<group>"; };
+		4632D2E22EA2C26F008D2B3A /* TabBarButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarButton.swift; sourceTree = "<group>"; };
+		4632D2E32EA2C280008D2B3A /* ArticleCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleCardView.swift; sourceTree = "<group>"; };
+		4632D2E42EA2C297008D2B3A /* CustomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabBar.swift; sourceTree = "<group>"; };
+		4632D2E52EA2C2A8008D2B3A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		46F34BD52EABF4B500BD3BBF /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		46F34BD72EABF71300BD3BBF /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,16 +52,40 @@
 			isa = PBXGroup;
 			children = (
 				4632D2D02EA2C1C3008D2B3A /* nexus_hub */,
-				4632D2CF2EA2C1C3008D2B3A /* Products */,
+				4632D2CF2EA2C1C3008D2B3A /* Models */,
+				4632D2DE2EA2C209008D2B3A /* Views */,
+				4632D2DF2EA2C216008D2B3A /* Supporting Views */,
 			);
 			sourceTree = "<group>";
 		};
-		4632D2CF2EA2C1C3008D2B3A /* Products */ = {
+		4632D2CF2EA2C1C3008D2B3A /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				4632D2E02EA2C238008D2B3A /* Article.swift */,
 				4632D2CE2EA2C1C3008D2B3A /* nexus_hub.app */,
 			);
-			name = Products;
+			name = Models;
+			sourceTree = "<group>";
+		};
+		4632D2DE2EA2C209008D2B3A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				46F34BD72EABF71300BD3BBF /* MainView.swift */,
+				46F34BD52EABF4B500BD3BBF /* InsightsView.swift */,
+				4632D2E52EA2C2A8008D2B3A /* ContentView.swift */,
+				4632D2E42EA2C297008D2B3A /* CustomTabBar.swift */,
+				4632D2E32EA2C280008D2B3A /* ArticleCardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4632D2DF2EA2C216008D2B3A /* Supporting Views */ = {
+			isa = PBXGroup;
+			children = (
+				4632D2E22EA2C26F008D2B3A /* TabBarButton.swift */,
+				4632D2E12EA2C259008D2B3A /* InfoLabel.swift */,
+			);
+			path = "Supporting Views";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -95,7 +138,7 @@
 			mainGroup = 4632D2C52EA2C1C3008D2B3A;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 4632D2CF2EA2C1C3008D2B3A /* Products */;
+			productRefGroup = 4632D2CF2EA2C1C3008D2B3A /* Models */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -119,6 +162,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4632D2E82EA2C370008D2B3A /* CustomTabBar.swift in Sources */,
+				46F34BD82EABF71300BD3BBF /* MainView.swift in Sources */,
+				46F34BD62EABF4B500BD3BBF /* InsightsView.swift in Sources */,
+				4632D2E72EA2C36C008D2B3A /* ContentView.swift in Sources */,
+				4632D2EA2EA2C37A008D2B3A /* TabBarButton.swift in Sources */,
+				4632D2E62EA2C363008D2B3A /* Article.swift in Sources */,
+				4632D2EB2EA2C37E008D2B3A /* InfoLabel.swift in Sources */,
+				4632D2E92EA2C375008D2B3A /* ArticleCardView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
